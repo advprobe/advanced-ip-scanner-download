@@ -1,5 +1,9 @@
 # Advanced IP Scanner 2.5.4594.1 Download for Windows 10/11
 
+![version](https://img.shields.io/badge/version-2.5.4594.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-20.1_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 Advanced IP Scanner walks one subnet or a whole address range with ICMP echo requests and ARP lookups, then fills in hostname, MAC address and network adapter maker for every machine that answers. Open ports 135, 139, 445 and 3389 are checked on the way, so Windows hosts, shared folders and RDP endpoints are marked in the same table. Right-click actions start an RDP or Radmin session, send a Wake-on-LAN magic packet or shut a computer down with supplied credentials. The result list exports to CSV, HTML or XML, which makes two scans of the same range easy to diff.
 
 The scan is a sequence rather than a single probe. An ICMP echo request decides whether an address is alive; the ARP table supplies the MAC address, but only for hosts on the same broadcast segment, because ARP does not cross routers. A reverse DNS or NetBIOS query fills the name column, and a short TCP connect attempt on the four ports above marks the services that answer. Each stage can fail on its own, so a host with a name but no MAC, or a MAC with no open ports, is normal rather than a bug.
@@ -17,14 +21,6 @@ The scan is a sequence rather than a single probe. An ICMP echo request decides 
 | **Architecture** | x86 / x64 |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Freeware |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **Advanced IP Scanner 2.5.4594.1** | 20.1 MB | [Download](https://download.advanced-ip-scanner.com/download/files/Advanced_IP_Scanner_2.5.4594.1.exe) |
-
-The link points at the file itself, so the browser saves the installer without an intermediate page. The executable on that host is the same one described here.
 
 ## Works with
 
