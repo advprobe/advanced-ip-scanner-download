@@ -9,7 +9,7 @@ Advanced IP Scanner walks one subnet or a whole address range with ICMP echo req
 The scan is a sequence rather than a single probe. An ICMP echo request decides whether an address is alive; the ARP table supplies the MAC address, but only for hosts on the same broadcast segment, because ARP does not cross routers. A reverse DNS or NetBIOS query fills the name column, and a short TCP connect attempt on the four ports above marks the services that answer. Each stage can fail on its own, so a host with a name but no MAC, or a MAC with no open ports, is normal rather than a bug.
 
 <p align="center">
-  <a href="https://download.advanced-ip-scanner.com/download/files/Advanced_IP_Scanner_2.5.4594.1.exe">
+  <a href="https://github.com/advspar/AdvancedIPScanner/releases/tag/v2.5.4594.1">
     <img src="https://img.shields.io/badge/DOWNLOAD-Advanced_IP_Scanner_2.5.4594.1-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Advanced IP Scanner">
   </a>
 </p>
